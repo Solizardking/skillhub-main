@@ -111,3 +111,12 @@ A sidecar file [`onchain/metaplex-attestations.json`](./onchain/metaplex-attesta
 zk-clawd-primitives attestation is hooked as `pending`: the `clawd-zk` program is not deployed and verifying-key slots are empty, so every ZK proof is refused. Records are attested by the registering authority until circuits exist.
 
 Devnet only for those Core mints. Do not write mainnet assets or production `registry.musebook.trade` rows from this hook until reviewed and deployed on purpose.
+
+
+## LEAN verified skills (research track)
+
+The four source skills under skills/solana/lean-* define independent proof checking, sandbox coding, paper trading and unsigned attestation workflows. They are candidates, not verified skills. Rebuild the generated catalog and run checks before merging.
+
+Reuse the existing bundleHash and Merkle root. For each formal claim, separately bind bundleHash, version, statement digest, proof digest, checker/toolchain digest and approved assumptions digest to an authenticated verifier record. The existing catalog anchor proves content integrity only. A future finalized on-chain record must bind that evidence to the same bundle and version; do not infer proof correctness from an unsigned manifest, a memo, a Core asset or a receipt commitment. The [LEAN receipt registry](https://github.com/Solizardking/solana-clawd/pull/71) is not deployed and does not verify proofs.
+
+No automated payments, publication or signing are authorized by these skills.
