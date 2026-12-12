@@ -788,6 +788,7 @@
       </div>
       <nav class="actions" aria-label="Hub links">
         <a class="tool-link primary" href="./">Catalog</a>
+        <a class="tool-link" href="https://github.com/Solizardking/skills" target="_blank" rel="noopener">CoinGecko source</a>
         <a class="tool-link" href="publish/">Publish</a>
         <a class="tool-link" href="submissions/">Submissions</a>
         <a class="tool-link" id="scannerLink" href="scanner/">Scanner</a>
@@ -1097,7 +1098,7 @@
         "Use skill-creator to create or update " + slug + ". Purpose: " + purpose + " Include resources: " + resources + ".",
         "",
         "Install creator:",
-        "npx github:Solizardking/skills install skill-creator",
+        "npx github:Solizardking/skillhub-main install skill-creator",
         "",
         "Validate after edits:",
         "scripts/quick_validate.py <path-to-" + slug + ">"
@@ -1187,6 +1188,7 @@
               <button class="copy-action" type="button" data-install="${escapeAttr(installCommand(skill.slug))}">Install</button>
               <button class="open-action" type="button" data-tip="${escapeAttr(skill.slug)}">Tip</button>
               <a class="open-action" href="api/skills/${encodeSkillPath(skill.slug)}/SKILL.md">Open</a>
+              ${skill.slug === "coingecko" ? '<a class="open-action" href="https://github.com/Solizardking/skills" target="_blank" rel="noopener">Standalone source</a>' : ""}
             </span>
           </div>
         </article>
@@ -1257,7 +1259,7 @@
     }
 
     function installCommand(slug) {
-      return `npx github:Solizardking/skills install ${slug}`;
+      return `npx github:Solizardking/skillhub-main install ${slug}`;
     }
 
     async function copyText(value) {
