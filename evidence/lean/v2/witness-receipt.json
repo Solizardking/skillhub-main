@@ -1,0 +1,10 @@
+{
+  "schema": "clawd.lean-witness.v2",
+  "scope": "restricted-dispatcher-evidence-only",
+  "certificateSha256": "9c49d25a9f6cded139330863c59b8f004da0d0fabf853715b7b201be94de2d98",
+  "guardianLogSha256": "3b9b7ec7fea434f2db4e9c05fe49fa706c781db448b105aad900b90a21442f5c",
+  "priorWitnessSha256": "706deb49bb40651b19cf9fd0dfbfae2194572e80ffd6e4e501ad442fb1dca0d1",
+  "issuerKeyId": "eeb9c2672dafb09cb852106b5ca9381508fcdf24dc6612246428b1074893762e",
+  "issuedAt": "2026-12-12T00:38:27.673Z",
+  "signature": "4bb15158d076375031f201c66c3d3716bf91af4f2f8dd17e2bffdc721d24d537b826cfd287aef3c6fb40bca9bcc37963aa625b57b2f2f9aab21af091dceab40b"
+}

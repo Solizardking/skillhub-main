@@ -1,0 +1,183 @@
+{
+  "schema": "clawd.lean-certificate.v2",
+  "kind": "restricted-dispatcher-evidence",
+  "prior": {
+    "certificateSha256": "0d23f39abd40ce7fb2862807f1e247eb631f09bc4a0014ee9e7700dc22b79153",
+    "reportSha256": "a20b4b757b9017909b5cbd5091ad678fcaaafcb8f76c97ba3ebd933b42ae4aad",
+    "witnessReceiptSha256": "706deb49bb40651b19cf9fd0dfbfae2194572e80ffd6e4e501ad442fb1dca0d1",
+    "signatureScope": "historical-policy-model-evidence-only"
+  },
+  "source": {
+    "repo": "Solizardking/OpenClawd-agent-kit",
+    "testedRevision": "ad9f00f7a1555b5ac6bb1873c64d32a754538090",
+    "mergedRevision": "464fdcb30b6909744127f0a5ad7d94ff59cb96c6",
+    "matchedFiles": [
+      {
+        "path": "verification/guardian-v1/SkillPolicy.lean",
+        "gitBlob": "2ebc76f278100b30c6beb7cd115874b5d3d160b7"
+      },
+      {
+        "path": "verification/guardian-v1/Guardian.lean",
+        "gitBlob": "f032904df58607760a6fbb4ec21de817e9586f0d"
+      },
+      {
+        "path": "crates/kit-core/src/guardian_v1.rs",
+        "gitBlob": "386b329e267d92fc31226ab0b1c728a4ec0d3b78"
+      },
+      {
+        "path": "scripts/check-guardian-v1.sh",
+        "gitBlob": "bec92e523d4e77a43fbc2975fc2fe4a1c41e0175"
+      },
+      {
+        "path": "verification/guardian-v1/check-axioms.py",
+        "gitBlob": "0bac7f4f86a8ea2de990042de1687fb6d35ef942"
+      },
+      {
+        "path": "verification/guardian-v1/Dockerfile",
+        "gitBlob": "9ae09c5e1ead9b0e4f182d2f179137c0ae222f6e"
+      },
+      {
+        "path": "crates/kit-core/src/lib.rs",
+        "gitBlob": "e73d2847f73a028e298c55048a430b9439ae865b"
+      },
+      {
+        "path": "Cargo.toml",
+        "gitBlob": "5c4f51d036b515918e87ca8d591c37086baa7d28"
+      },
+      {
+        "path": "Cargo.lock",
+        "gitBlob": "517af10b993484524d7d5aa0b22b024bd8ac73e4"
+      },
+      {
+        "path": "crates/kit-core/Cargo.toml",
+        "gitBlob": "3aecc41bfc0bc50855612685b221b72ef177d242"
+      },
+      {
+        "path": "rust-toolchain.toml",
+        "gitBlob": "4eff4b4b5aa38930cd4704ac54dbf3f5fd0b80a1"
+      }
+    ]
+  },
+  "verification": {
+    "deploymentId": "837d6ba2-b567-4533-ae5a-82bb8717cb04",
+    "imageDigest": "sha256:62cb3c541cfd7ebf2675cf590c3decc74bd695e75510a6c790fd394af089982b",
+    "leanToolchain": "leanprover/lean4:v4.34.0",
+    "rustToolchain": "1.93.1",
+    "logKind": "selected trimmed build-log lines",
+    "logSha256": "3b9b7ec7fea434f2db4e9c05fe49fa706c781db448b105aad900b90a21442f5c",
+    "theorems": [
+      {
+        "name": "ClawdSkills.no_sign",
+        "axioms": [
+          "propext"
+        ]
+      },
+      {
+        "name": "ClawdSkills.no_submit",
+        "axioms": [
+          "propext"
+        ]
+      },
+      {
+        "name": "ClawdSkills.no_pay",
+        "axioms": [
+          "propext"
+        ]
+      },
+      {
+        "name": "ClawdSkills.no_deploy",
+        "axioms": [
+          "propext"
+        ]
+      },
+      {
+        "name": "ClawdSkills.no_disclose",
+        "axioms": [
+          "propext"
+        ]
+      },
+      {
+        "name": "ClawdSkills.paper_only",
+        "axioms": [
+          "propext"
+        ]
+      },
+      {
+        "name": "ClawdSkills.sandbox_only",
+        "axioms": [
+          "propext"
+        ]
+      },
+      {
+        "name": "ClawdSkills.attestation_unsigned_only",
+        "axioms": [
+          "propext"
+        ]
+      },
+      {
+        "name": "ClawdSkills.proof_local_only",
+        "axioms": [
+          "propext"
+        ]
+      },
+      {
+        "name": "GuardianV1.dispatch_refines_policy",
+        "axioms": [
+          "propext"
+        ]
+      },
+      {
+        "name": "GuardianV1.unknown_skill_denied",
+        "axioms": [
+          "propext"
+        ]
+      },
+      {
+        "name": "GuardianV1.unknown_effect_denied",
+        "axioms": [
+          "propext"
+        ]
+      },
+      {
+        "name": "GuardianV1.no_sign_dispatch",
+        "axioms": [
+          "propext"
+        ]
+      },
+      {
+        "name": "GuardianV1.no_submit_dispatch",
+        "axioms": [
+          "propext"
+        ]
+      },
+      {
+        "name": "GuardianV1.no_pay_dispatch",
+        "axioms": [
+          "propext"
+        ]
+      },
+      {
+        "name": "GuardianV1.no_deploy_dispatch",
+        "axioms": [
+          "propext"
+        ]
+      },
+      {
+        "name": "GuardianV1.no_disclose_dispatch",
+        "axioms": [
+          "propext"
+        ]
+      }
+    ],
+    "rustTestsPassed": 2,
+    "rustTestsFailed": 0,
+    "decisionCases": 55,
+    "allowedCases": 5,
+    "deniedCases": 50
+  },
+  "scope": "Fixed restricted Rust dispatcher and finite oracle correspondence only; not complete Rust-to-Lean refinement, not whole-agent integration.",
+  "issuerSignature": null,
+  "attestation": "not_submitted",
+  "certifiesSkill": false,
+  "authorizesExecution": false
+}

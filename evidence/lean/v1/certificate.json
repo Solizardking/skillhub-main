@@ -1,0 +1,110 @@
+{
+  "schema": "clawd.lean-certificate.v1",
+  "kind": "policy-model-evidence",
+  "source": {
+    "repo": "themusebook/skills",
+    "revision": "828fa43c5a48a3a88f7667222669b46f7a26a805"
+  },
+  "skills": [
+    {
+      "slug": "solana/lean-proof-verification",
+      "bundleHash": "sha256-26e17e3a1bbb304ef241db57e4da16762f3bf5e0b51b20a595002438571273fd",
+      "files": [
+        {
+          "path": "references/SkillPolicy.lean",
+          "bytes": 2157,
+          "sha256": "sha256-75965e85c17cd14d00eced8521e78d9ca721b19bfdea23fcbda0a199eb39b35e",
+          "gitBlob": "2ebc76f278100b30c6beb7cd115874b5d3d160b7"
+        },
+        {
+          "path": "references/SPEC.md",
+          "bytes": 1801,
+          "sha256": "sha256-0d271869d1ff647d633d38f7f6d1a53cadea4aa86ad0cfabcc754219d1a23153",
+          "gitBlob": "938ceecedd89f77360707649ef624ca8cd671fbc"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 934,
+          "sha256": "sha256-be0342ed7f15f7621a2c3d11ecafbb2656d557b611078d165a51af7f3cb1dc5f",
+          "gitBlob": "e4281eae198e463d59d090097817e70185f88258"
+        }
+      ],
+      "excludedFiles": [
+        {
+          "path": "references/verification.json",
+          "sha256": "sha256-8a07fc4649c406c35bf10002bc8d52bea61ec4a95e56af74512feef14f7a1ed9",
+          "gitBlob": "e82d20329ed00facdb8701d0ca787c5caf617a32",
+          "reason": "excluded by skill-bundle-v1; status metadata only"
+        }
+      ]
+    },
+    {
+      "slug": "solana/lean-verified-coding",
+      "bundleHash": "sha256-e99f7edd5d0f508e671a8b9306664fbd1cda9f33a980d034990558754a02a6b1",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "bytes": 878,
+          "sha256": "sha256-c62e9be4ca55a356e1989e5bf42e036737c37745db0ffa1d69488290b96748ee",
+          "gitBlob": "21e38b188553236c96dfb8056b5772cf26300fd4"
+        }
+      ],
+      "excludedFiles": []
+    },
+    {
+      "slug": "solana/lean-paper-trading",
+      "bundleHash": "sha256-a1937bd4fa93690a2864eda48974318e113616c3703e9ae1bfedce0b73d2b966",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "bytes": 910,
+          "sha256": "sha256-57e7208707278d932eb054b32c72a552e2f6a349fff47a1a90e84e9ecfe69236",
+          "gitBlob": "934ef9d645b475701aaaa6321cda21983b4d86f7"
+        }
+      ],
+      "excludedFiles": []
+    },
+    {
+      "slug": "solana/lean-onchain-attestation",
+      "bundleHash": "sha256-b64c9035a16630b7904eea0eb111e0b4f235795982dd468f86c7abe8cdf4973e",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "bytes": 980,
+          "sha256": "sha256-ba3e6463023fe6888a2d12234c5c5813627ec25bd322416ed17c0d3c38c32372",
+          "gitBlob": "59c9e22c5386e27181ac83940b63c4ee95a4ba33"
+        }
+      ],
+      "excludedFiles": []
+    }
+  ],
+  "proof": {
+    "modelSha256": "75965e85c17cd14d00eced8521e78d9ca721b19bfdea23fcbda0a199eb39b35e",
+    "modelGitBlob": "2ebc76f278100b30c6beb7cd115874b5d3d160b7",
+    "reportSha256": "a20b4b757b9017909b5cbd5091ad678fcaaafcb8f76c97ba3ebd933b42ae4aad",
+    "proverRevision": "ea625c31b00e24c18871044ed5f649e4f8f76d70",
+    "toolchain": "leanprover/lean4:v4.34.0",
+    "requiredTheorems": [
+      "ClawdSkills.attestation_unsigned_only",
+      "ClawdSkills.no_deploy",
+      "ClawdSkills.no_disclose",
+      "ClawdSkills.no_pay",
+      "ClawdSkills.no_sign",
+      "ClawdSkills.no_submit",
+      "ClawdSkills.paper_only",
+      "ClawdSkills.proof_local_only",
+      "ClawdSkills.sandbox_only"
+    ],
+    "axioms": {
+      "propext": 23
+    },
+    "railwayDeployment": "2fff5098-58f4-4aa9-9eab-c12f5b9b1e60",
+    "workerRevision": "84012fc64d64e56fef2a682e6fa15ebfb7423b0a"
+  },
+  "scope": "The reviewed mathematical policy model is kernel-checked. Skill bundle association is not runtime correspondence.",
+  "runtimeRefinement": "not_checked",
+  "attestation": "not_submitted",
+  "issuerSignature": null,
+  "certifiesSkill": false,
+  "authorizesExecution": false
+}

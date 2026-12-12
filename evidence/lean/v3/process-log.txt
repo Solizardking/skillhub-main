@@ -1,0 +1,8 @@
+leanprover/lean4:v4.34.0 installed - Lean (version 4.34.0, x86_64-unknown-linux-gnu, commit 293d5d0c0c3f3dded4688b3ccd6a33939ac5102b, Release)
+running 3 tests
+test guardian_v1::tests::guardian_lean_oracle_when_provided ... ok
+test guardian_v1::tests::exhaustive_closed_profile ... ok
+test tests::fixed_protocol ... ok
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+GUARDIAN_PROCESS_PASS matrix=55 malformed=7 binary_sha256=ea51e31c4702432bc9f805b5a2bccaab220d2e923146361ac086510890351b97
+containerimage.digest: sha256:76472cfb4105295ead92918e209f77c296268858d736888295c4aaddc2968717
