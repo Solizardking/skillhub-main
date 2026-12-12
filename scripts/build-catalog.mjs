@@ -380,6 +380,7 @@ async function renderPublic(skills) {
   files.set("skills/index.html", renderIndexHtml(catalog));
   await addScannerDashboard(files);
   await addHubSurfacePages(files);
+  await addLeanIntakePage(files);
   await addPublicLedgerArtifacts(files);
 
   const verifications = [];
@@ -478,6 +479,20 @@ async function addBrandAssets(files) {
 }
 
 /** Durable hub pages (survive full public/ wipe). Prefer site/ then existing public/. */
+async function addLeanIntakePage(files) {
+  for (const name of ["index.html","submit.js"]) {
+    files.set("submit/"+name, await readFile(path.join(ROOT,"site","submit",name)));
+  }
+  const raw = process.env.SKILLHUB_LEAN_INTAKE_URL || "";
+  let endpoint = null;
+  if (raw) {
+    const u = new URL(raw);
+    if(u.protocol!=="https:"||u.username||u.password||u.search||u.hash||u.pathname!=="/v1/submissions")throw new Error("Invalid LEAN intake endpoint");
+    endpoint = u.href;
+  }
+  files.set("api/lean/intake-config.json", JSON.stringify({schema:"clawd.lean-intake-config.v1",enabled:Boolean(endpoint),endpoint,maxBytes:65536,certificationEnabled:false},null,2)+"\n");
+}
+
 async function addHubSurfacePages(files) {
   const pages = [
     ["skills-store/index.html", ["site/skills-store/index.html", "public/skills-store/index.html"]],
@@ -2464,6 +2479,7 @@ function renderIndexHtml(catalog) {
         <a class="tool-link primary" href="./">Catalog</a>
         <a class="tool-link" href="https://github.com/Solizardking/skills" target="_blank" rel="noopener">CoinGecko source</a>
         <a class="tool-link" href="https://skills.lean.trading/lean">LEAN evidence</a>
+        <a class="tool-link" href="https://skills.lean.trading/submit/">Submit a skill</a>
         <a class="tool-link" href="publish/">Publish</a>
         <a class="tool-link" href="submissions/">Submissions</a>
         <a class="tool-link" id="scannerLink" href="scanner/">Scanner</a>
