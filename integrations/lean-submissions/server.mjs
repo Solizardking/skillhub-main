@@ -23,6 +23,7 @@ export async function createIntake(root){
    if(req.method==="GET"&&match){return ids.has(match[1])?respond(res,200,result(match[1])):respond(res,404,{error:"not found"});}
    if(req.url!=="/v1/submissions"||req.method!=="POST"){req.resume();return respond(res,404,{error:"not found"});}
    if(!/^text\/markdown(?:;\s*charset=utf-8)?$/i.test(req.headers["content-type"]??"")){req.resume();return respond(res,415,{error:"send UTF-8 text/markdown"});}
+   if(Number(req.headers["content-length"])>MAX){req.resume();return respond(res,413,{error:"maximum 65536 bytes"});}
    if(req.headers["content-encoding"]){req.resume();return respond(res,415,{error:"compression not accepted"});}
    if(Date.now()-windowStart>=60000){remaining=30;windowStart=Date.now();}
    if(remaining<=0||active>=MAX_ACTIVE){req.resume();return respond(res,429,{error:"intake busy; retry later"});}
@@ -30,7 +31,7 @@ export async function createIntake(root){
    const deadline=setTimeout(()=>req.destroy(),10000);
    try {
     let length=0;const chunks=[];
-    for await (const chunk of req){length+=chunk.length;if(length>MAX){respond(res,413,{error:"maximum 65536 bytes"});req.destroy();return;}chunks.push(chunk);}
+    for await (const chunk of req.iterator({destroyOnReturn:false})){length+=chunk.length;if(length>MAX){res.setHeader("Connection","close");res.once("finish",()=>req.destroy());respond(res,413,{error:"maximum 65536 bytes"});return;}chunks.push(chunk);}
     const bytes=Buffer.concat(chunks);
     let md;try{md=new TextDecoder("utf-8",{fatal:true}).decode(bytes);}catch{return respond(res,400,{error:"invalid UTF-8"});}
     if(!md.trim()||md.includes("\u0000"))return respond(res,400,{error:"empty or invalid Markdown"});
