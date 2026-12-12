@@ -1,0 +1,13 @@
+FROM node:22-bookworm-slim
+SHELL ["/bin/bash","-o","pipefail","-c"]
+ENV ELAN_HOME=/opt/elan PATH=/opt/elan/bin:$PATH
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates curl zstd xz-utils python3 && rm -rf /var/lib/apt/lists/*
+RUN curl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o /tmp/elan-init.sh && sh /tmp/elan-init.sh -y --default-toolchain none && rm /tmp/elan-init.sh && elan toolchain install leanprover/lean4:v4.34.0
+WORKDIR /work
+COPY Admission.lean reviewed-job.mjs reviewed-job.test.mjs server.mjs server.test.mjs finalized-readback.mjs finalized-readback.test.mjs ./
+RUN ELAN_TOOLCHAIN=leanprover/lean4:v4.34.0 lean -DwarningAsError=true Admission.lean | tee /tmp/axioms.txt
+RUN python3 -c 'import re; from pathlib import Path; s=Path("/tmp/axioms.txt").read_text(); names=set(re.findall(r"LeanSkillAdmission\.(\w+)",s)); assert names=={"admission_requires_finalized","admission_requires_proof","admission_requires_correspondence","admission_requires_trust","admission_requires_scan","admission_requires_spec","admission_requires_hashes","all_gates_suffice"},s; assert "sorryAx" not in s and "native_decide" not in s; print("ADMISSION_KERNEL_CHECK_PASS theorems=8")'
+RUN node --test reviewed-job.test.mjs server.test.mjs finalized-readback.test.mjs
+USER node
+EXPOSE 8080
+CMD ["node","-e","require('node:http').createServer((req,res)=>{if(req.url==='/health'&&req.method==='GET'){res.writeHead(200,{'Content-Type':'application/json'});res.end(JSON.stringify({ok:true,scope:'admission-model-and-reviewed-job-tests-only',authorizesExecution:false}));}else{res.writeHead(404);res.end();}}).listen(8080,'0.0.0.0')"]
