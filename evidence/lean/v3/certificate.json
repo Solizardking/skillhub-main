@@ -1,0 +1,60 @@
+{
+  "schema": "clawd.lean-certificate.v3",
+  "kind": "restricted-compiled-process-evidence",
+  "prior": {
+    "certificateSha256": "9c49d25a9f6cded139330863c59b8f004da0d0fabf853715b7b201be94de2d98",
+    "witnessReceiptSha256": "ab81b0f366959ad98c62554854e857a97674dbd401fa152f14a44588c5af1999",
+    "signatureScope": "restricted-dispatcher-evidence-only"
+  },
+  "source": {
+    "repo": "Solizardking/OpenClawd-agent-kit",
+    "testedRevision": "0c9589052409bec38b43737e0c8931755b4c336a",
+    "mergedRevision": "20615a25f79fe7120e7fbd58fce3a10b2058eb9c",
+    "matchedFiles": [
+      {
+        "path": "verification/guardian-v1/SkillPolicy.lean",
+        "gitBlob": "2ebc76f278100b30c6beb7cd115874b5d3d160b7"
+      },
+      {
+        "path": "verification/guardian-v1/Guardian.lean",
+        "gitBlob": "f032904df58607760a6fbb4ec21de817e9586f0d"
+      },
+      {
+        "path": "crates/kit-core/src/guardian_v1.rs",
+        "gitBlob": "386b329e267d92fc31226ab0b1c728a4ec0d3b78"
+      },
+      {
+        "path": "verification/guardian-v1/runtime/main.rs",
+        "gitBlob": "bd89581f20fb8daa32886e6b97d7fd16a2213a92"
+      },
+      {
+        "path": "verification/guardian-v1/runtime/verify-process.py",
+        "gitBlob": "a628295caf4324579868b5ca21013d93e4d62af0"
+      },
+      {
+        "path": "verification/guardian-v1/runtime/Dockerfile.verify",
+        "gitBlob": "750678a19f8cf2e8b27955df16f87e728060700b"
+      }
+    ]
+  },
+  "verification": {
+    "deploymentId": "0657738a-f337-47a2-b4f2-82ef091ad5bc",
+    "imageDigest": "sha256:76472cfb4105295ead92918e209f77c296268858d736888295c4aaddc2968717",
+    "binarySha256": "ea51e31c4702432bc9f805b5a2bccaab220d2e923146361ac086510890351b97",
+    "logSha256": "a23aaa8d1caa9462e5f85e12ac883a64e32430d085bcfe5451e9e96a4cddfe25",
+    "logKind": "selected trimmed build log lines",
+    "leanToolchain": "leanprover/lean4:v4.34.0",
+    "rustToolchain": "1.93.1",
+    "decisionCases": 55,
+    "malformedCases": 7,
+    "rustTestsPassed": 3,
+    "rustTestsFailed": 0,
+    "unitOracleEnvRequired": false,
+    "processOracleRequired": true
+  },
+  "scope": "Finite correspondence for the specific compiled process in the verifier image. No universal parser proof, reproducible build proof, OS isolation certification, or whole-agent runtime integration.",
+  "issuerSignature": null,
+  "attestation": "not_submitted",
+  "certifiesSkill": false,
+  "authorizesExecution": false
+}

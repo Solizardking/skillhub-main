@@ -1,0 +1,9 @@
+{
+  "schema": "clawd.lean-witness.v1",
+  "scope": "historical-policy-model-evidence-only",
+  "certificateSha256": "0d23f39abd40ce7fb2862807f1e247eb631f09bc4a0014ee9e7700dc22b79153",
+  "reportSha256": "a20b4b757b9017909b5cbd5091ad678fcaaafcb8f76c97ba3ebd933b42ae4aad",
+  "issuerKeyId": "eeb9c2672dafb09cb852106b5ca9381508fcdf24dc6612246428b1074893762e",
+  "issuedAt": "2026-12-11T23:48:29.458Z",
+  "signature": "adcfbebfa21a1733610b866f5e04e3aafaff76d28cff43b27b8255a7a0213e48478c1132ff9165e4d3614da376fc9234bd2e74825ecb35a91f4ac9dbf6038d0e"
+}

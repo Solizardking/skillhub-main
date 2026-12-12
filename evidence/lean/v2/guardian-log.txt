@@ -1,0 +1,23 @@
+running 2 tests
+test guardian_v1::tests::exhaustive_closed_profile ... ok
+test guardian_v1::tests::guardian_lean_oracle_when_provided ... ok
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 14 filtered out; finished in 0.00s
+'ClawdSkills.no_sign' depends on axioms: [propext]
+'ClawdSkills.no_submit' depends on axioms: [propext]
+'ClawdSkills.no_pay' depends on axioms: [propext]
+'ClawdSkills.no_deploy' depends on axioms: [propext]
+'ClawdSkills.no_disclose' depends on axioms: [propext]
+'ClawdSkills.paper_only' depends on axioms: [propext]
+'ClawdSkills.sandbox_only' depends on axioms: [propext]
+'ClawdSkills.attestation_unsigned_only' depends on axioms: [propext]
+'ClawdSkills.proof_local_only' depends on axioms: [propext]
+'GuardianV1.dispatch_refines_policy' depends on axioms: [propext]
+'GuardianV1.unknown_skill_denied' depends on axioms: [propext]
+'GuardianV1.unknown_effect_denied' depends on axioms: [propext]
+'GuardianV1.no_sign_dispatch' depends on axioms: [propext]
+'GuardianV1.no_submit_dispatch' depends on axioms: [propext]
+'GuardianV1.no_pay_dispatch' depends on axioms: [propext]
+'GuardianV1.no_deploy_dispatch' depends on axioms: [propext]
+'GuardianV1.no_disclose_dispatch' depends on axioms: [propext]
+GUARDIAN_AXIOM_AUDIT_PASS required=8
+containerimage.digest: sha256:62cb3c541cfd7ebf2675cf590c3decc74bd695e75510a6c790fd394af089982b

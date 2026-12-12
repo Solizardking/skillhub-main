@@ -1,6 +1,8 @@
 #!/usr/bin/env node
 
 import { createHash } from "node:crypto";
+import { addLeanEvidence } from "./publish-lean-evidence.mjs";
+import { certifiedCatalog } from "./lean-admission.mjs";
 import { mkdir, readdir, readFile, rm, writeFile } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import path from "node:path";
@@ -13,6 +15,7 @@ const SKILLS_ROOT = path.join(ROOT, "skills");
 const CHECK = process.argv.includes("--check");
 const SITE_URL = process.env.SKILLHUB_SITE_URL || "https://skills.x402.wtf";
 const SITE_ALIASES = [
+  "https://skills.lean.trading",
   "https://skills.x402.wtf",
   "https://skills.onchainai.fund",
   "https://skills.clawdcode.net",
@@ -407,6 +410,9 @@ async function renderPublic(skills) {
       verification: `/api/skills/${skill.slug}/verification.json`,
     });
   }
+
+  await addLeanEvidence(files, ROOT);
+  files.set("api/lean-certified.json", JSON.stringify(certifiedCatalog(verifications), null, 2)+"\n");
 
   const registry = renderOnchainRegistry(catalog, verifications);
   files.set("api/verification.json", `${JSON.stringify(registry, null, 2)}\n`);
@@ -1495,6 +1501,8 @@ function renderSiteManifest(catalog, registry) {
       skillMetadata: `${SITE_URL}/api/skills/{skill}/metadata.json`,
       skillSource: `${SITE_URL}/api/skills/{skill}/SKILL.md`,
       skillVerification: `${SITE_URL}/api/skills/{skill}/verification.json`,
+      leanEvidence: `${SITE_URL}/api/lean/status.json`,
+      leanCertified: `${SITE_URL}/api/lean-certified.json`,
       onchainRegistry: `${SITE_URL}/.well-known/onchain-skill-registry.json`,
       submissions: `${SITE_URL}/api/submissions.json`,
       onchainSummary: `${SITE_URL}/api/onchain.json`,
@@ -2454,6 +2462,7 @@ function renderIndexHtml(catalog) {
       </div>
       <nav class="actions" aria-label="Hub links">
         <a class="tool-link primary" href="./">Catalog</a>
+        <a class="tool-link" href="https://skills.lean.trading/lean">LEAN evidence</a>
         <a class="tool-link" href="publish/">Publish</a>
         <a class="tool-link" href="submissions/">Submissions</a>
         <a class="tool-link" id="scannerLink" href="scanner/">Scanner</a>
