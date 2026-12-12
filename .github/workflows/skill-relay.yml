@@ -18,6 +18,8 @@ on:
       - "scripts/skill-relay.mjs"
       - "scripts/publish-onchain.mjs"
       - "package.json"
+      - "package-lock.json"
+      - ".github/workflows/skill-relay.yml"
   workflow_dispatch:
     inputs:
       publish_onchain:
