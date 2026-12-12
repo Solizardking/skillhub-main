@@ -480,6 +480,7 @@ async function addBrandAssets(files) {
 
 /** Durable hub pages (survive full public/ wipe). Prefer site/ then existing public/. */
 async function addLeanIntakePage(files) {
+  files.set("SUBMIT.md", await readFile(path.join(ROOT,"SUBMIT.md")));
   for (const name of ["index.html","submit.js"]) {
     files.set("submit/"+name, await readFile(path.join(ROOT,"site","submit",name)));
   }
@@ -2480,6 +2481,7 @@ function renderIndexHtml(catalog) {
         <a class="tool-link" href="https://github.com/Solizardking/skills" target="_blank" rel="noopener">CoinGecko source</a>
         <a class="tool-link" href="https://skills.lean.trading/lean">LEAN evidence</a>
         <a class="tool-link" href="https://skills.lean.trading/submit/">Submit a skill</a>
+        <a class="tool-link" href="https://skills.lean.trading/SUBMIT.md">Agent submission guide</a>
         <a class="tool-link" href="publish/">Publish</a>
         <a class="tool-link" href="submissions/">Submissions</a>
         <a class="tool-link" id="scannerLink" href="scanner/">Scanner</a>
