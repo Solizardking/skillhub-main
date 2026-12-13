@@ -1,6 +1,6 @@
 ---
-name: writing-great-skills
-description: Reference for writing and editing skills well — the vocabulary and principles that make a skill predictable.
+name: productivity-writing-great-skills
+description: "Productivity collection edition of the skill-authoring reference, covering predictable agent procedures, invocation, and skill vocabulary."
 disable-model-invocation: true
 ---
 
