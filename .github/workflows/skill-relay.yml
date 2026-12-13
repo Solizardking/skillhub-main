@@ -16,6 +16,10 @@ on:
       - "skills/**"
       - "scripts/build-catalog.mjs"
       - "scripts/skill-relay.mjs"
+      - "scripts/lean-*.mjs"
+      - "scripts/publish-lean-evidence*.mjs"
+      - "scanner/bin/**"
+      - "evidence/lean/**"
       - "scripts/publish-onchain.mjs"
       - "package.json"
       - "package-lock.json"
@@ -72,6 +76,7 @@ jobs:
           # Include on-chain surfaces the relay regenerates (mirror + ledger + state).
           git add \
             catalog.json skills.sh.json HUB.md README.md assets public \
+            scanner/results/scan-results.json scanner/results/summary.md scanner/public/scan-data.js \
             onchain/relay-state.json \
             onchain/skills-process-state.json \
             onchain/agentregistry-mirror.json \
@@ -151,4 +156,4 @@ jobs:
               console.log('- agentregistry mirror:', m.catalog?.selected, '/', m.catalog?.totalSkills, m.catalog?.anchorStatus);
             " >> "$GITHUB_STEP_SUMMARY"
           fi
-          echo "- Site: https://skills.onchainai.fund" >> "$GITHUB_STEP_SUMMARY"
+          echo "- Site: https://skills.lean.trading" >> "$GITHUB_STEP_SUMMARY"
