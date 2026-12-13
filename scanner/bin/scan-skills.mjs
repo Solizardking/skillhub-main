@@ -536,7 +536,8 @@ function scanBundleFiles(bundleFiles) {
           message: rule.message,
           file: file.path,
           line: index + 1,
-          excerpt: trimExcerpt(line),
+          // Reports are published; never copy matched source lines into them.
+          excerpt: "[source excerpt withheld; review file and line in a trusted checkout]",
         });
       }
     }
