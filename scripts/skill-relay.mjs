@@ -61,6 +61,9 @@ const GENERATED_PATHS = [
   "assets/hub-banner.svg",
   "assets/chain-divider.svg",
   "public",
+  "scanner/results/scan-results.json",
+  "scanner/results/summary.md",
+  "scanner/public/scan-data.js",
   "onchain/publish-plan.json",
   "onchain/publish-receipt.json",
   "onchain/relay-state.json",
@@ -219,7 +222,10 @@ async function runPipeline({ reason }) {
   await run("node", ["scripts/build-catalog.mjs"]);
   // Scan after catalog so new skills are in inventory and risk results stay current.
   await run("node", ["scanner/bin/scan-skills.mjs", "--all-local"]);
+  // Rebuild the public scanner mirror from the just-generated, redacted scan.
+  await run("node", ["scripts/build-catalog.mjs"]);
   await run("node", ["scripts/smoke-test-skills.mjs"]);
+  await run("npm", ["run", "test:lean-evidence"]);
 
   // Sample install of a few NVIDIA skills into a temp root to prove installer paths.
   const sampleTarget = path.join(ROOT, ".relay-install-check");
