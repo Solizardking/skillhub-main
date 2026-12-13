@@ -1,6 +1,6 @@
 ---
-name: productivity-handoff
-description: Compact the current conversation into a handoff document for another agent to pick up.
+name: productivity-handoff-alias
+description: "Productivity collection edition of the agent handoff playbook: summarize the current session and point to artifacts for the next agent."
 argument-hint: "What will the next session be used for?"
 disable-model-invocation: true
 ---
