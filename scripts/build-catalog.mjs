@@ -3,6 +3,7 @@
 import { createHash } from "node:crypto";
 import { addLeanEvidence } from "./publish-lean-evidence.mjs";
 import { certifiedCatalog } from "./lean-admission.mjs";
+import { prepareAxiomReview } from "./lean-axiom-review.mjs";
 import { mkdir, readdir, readFile, rm, writeFile } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import path from "node:path";
@@ -416,6 +417,8 @@ async function renderPublic(skills) {
   files.set("api/lean-certified.json", JSON.stringify(certifiedCatalog(verifications), null, 2)+"\n");
 
   const registry = renderOnchainRegistry(catalog, verifications);
+  const pilot = verifications.find(v => v.slug === "magicblock");
+  if (pilot) files.set("api/lean/axiom/magicblock/review-request.json", JSON.stringify(prepareAxiomReview(pilot, registry), null, 2)+"\n");
   files.set("api/verification.json", `${JSON.stringify(registry, null, 2)}\n`);
   files.set(".well-known/onchain-skill-registry.json", `${JSON.stringify(registry, null, 2)}\n`);
   files.set("api/site.json", `${JSON.stringify(renderSiteManifest(catalog, registry), null, 2)}\n`);
