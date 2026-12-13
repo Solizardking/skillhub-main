@@ -2,6 +2,7 @@
   "name": "Skill Hub — skills.x402.wtf",
   "url": "https://skills.x402.wtf",
   "aliases": [
+    "https://skills.lean.trading",
     "https://skills.x402.wtf",
     "https://skills.onchainai.fund",
     "https://skills.clawdcode.net",
@@ -31,9 +32,9 @@
     }
   },
   "generatedAt": "1970-01-01T00:00:00.000Z",
-  "totalSkills": 688,
+  "totalSkills": 692,
   "categories": {
-    "Solana / Blockchain": 172,
+    "Solana / Blockchain": 176,
     "Dev Tools / Agents": 90,
     "Google / Ads": 11,
     "Google / Analytics": 2,
@@ -86,6 +87,8 @@
     "skillMetadata": "https://skills.x402.wtf/api/skills/{skill}/metadata.json",
     "skillSource": "https://skills.x402.wtf/api/skills/{skill}/SKILL.md",
     "skillVerification": "https://skills.x402.wtf/api/skills/{skill}/verification.json",
+    "leanEvidence": "https://skills.x402.wtf/api/lean/status.json",
+    "leanCertified": "https://skills.x402.wtf/api/lean-certified.json",
     "onchainRegistry": "https://skills.x402.wtf/.well-known/onchain-skill-registry.json",
     "submissions": "https://skills.x402.wtf/api/submissions.json",
     "onchainSummary": "https://skills.x402.wtf/api/onchain.json",
@@ -99,8 +102,8 @@
   "verification": {
     "chain": "solana",
     "status": "anchor-ready",
-    "merkleRoot": "sha256-2dd69b1932a58529c33d5778cfa507e82315987da96aa7bc37c9b0d03af6939b",
-    "catalogHash": "sha256-f1f412bca99744b59ae5a26dc36596e3e7456ce06748b11d19a4d7cdb54f7cf7"
+    "merkleRoot": "sha256-77f32942ceca0f2cd968eef592811acda4c1cad6d22540f1023c137a50d2cce4",
+    "catalogHash": "sha256-f99fc5ad6ff8014f6bbe31df9e9b0fbec0f2e4700f041e79a79979a126a3dbca"
   },
   "monetization": {
     "onchain": "Solana Pay tip URI per skill card",

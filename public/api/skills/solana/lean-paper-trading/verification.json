@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "skill-verification/v1",
+  "slug": "solana/lean-paper-trading",
+  "name": "lean-paper-trading",
+  "description": "Evaluate paper-trading plans against formal safety obligations without live orders.",
+  "source": "https://skills.x402.wtf/api/skills/solana/lean-paper-trading/SKILL.md",
+  "metadata": "https://skills.x402.wtf/api/skills/solana/lean-paper-trading/metadata.json",
+  "bundleHash": "sha256-a1937bd4fa93690a2864eda48974318e113616c3703e9ae1bfedce0b73d2b966",
+  "merkleLeaf": "sha256-863c88ef2aa27e06fb6fde9d988283d1d3860539526b4d07944f0efb89886018",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 910,
+      "sha256": "sha256-57e7208707278d932eb054b32c72a552e2f6a349fff47a1a90e84e9ecfe69236"
+    }
+  ],
+  "registry": "https://skills.x402.wtf/.well-known/onchain-skill-registry.json",
+  "solana": {
+    "cluster": "mainnet-beta",
+    "status": "anchor-ready",
+    "registryProgramId": null,
+    "registryPda": null
+  }
+}

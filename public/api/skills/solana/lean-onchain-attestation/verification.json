@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "skill-verification/v1",
+  "slug": "solana/lean-onchain-attestation",
+  "name": "lean-onchain-attestation",
+  "description": "Prepare and inspect unsigned Solana evidence commitments for skills and agent actions.",
+  "source": "https://skills.x402.wtf/api/skills/solana/lean-onchain-attestation/SKILL.md",
+  "metadata": "https://skills.x402.wtf/api/skills/solana/lean-onchain-attestation/metadata.json",
+  "bundleHash": "sha256-b64c9035a16630b7904eea0eb111e0b4f235795982dd468f86c7abe8cdf4973e",
+  "merkleLeaf": "sha256-246c28fcb6ec2a954225b3b49629e555b7b1d036a4c9cfd0917d642abce1853a",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 980,
+      "sha256": "sha256-ba3e6463023fe6888a2d12234c5c5813627ec25bd322416ed17c0d3c38c32372"
+    }
+  ],
+  "registry": "https://skills.x402.wtf/.well-known/onchain-skill-registry.json",
+  "solana": {
+    "cluster": "mainnet-beta",
+    "status": "anchor-ready",
+    "registryProgramId": null,
+    "registryPda": null
+  }
+}

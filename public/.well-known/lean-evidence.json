@@ -1,0 +1,31 @@
+{
+  "schema": "clawd.lean-public-evidence.v1",
+  "status": "authenticated-historical-compiled-process-evidence",
+  "sourceRepository": "themusebook/skills",
+  "sourceRevision": "ba1d289a171fecc0e9a5cab88f62cf14a5301acf",
+  "witnessVersions": [
+    1,
+    2,
+    3
+  ],
+  "certificateSha256": "16e27d7832e73b5bd73dcecd70893ee0521f47b4bff83abe4fbff07318e875f4",
+  "witnessSha256": "61d87956c811e2f0f0680d5d2e507392a03155cf993f27c42f74ec8e871464b8",
+  "binarySha256": "ea51e31c4702432bc9f805b5a2bccaab220d2e923146361ac086510890351b97",
+  "issuerKeyId": "eeb9c2672dafb09cb852106b5ca9381508fcdf24dc6612246428b1074893762e",
+  "trustScope": "restricted-compiled-process-evidence-only",
+  "trustMode": "pinned-repository-snapshot",
+  "currentBundleCorrespondenceChecked": false,
+  "liveRuntimeChecked": false,
+  "finalized": false,
+  "network": null,
+  "transactionSignature": null,
+  "certificationEnabled": false,
+  "certifiesSkill": false,
+  "authorizesExecution": false,
+  "links": {
+    "evidence": "/api/lean/evidence/v3/certificate.json",
+    "receipt": "/api/lean/evidence/v3/witness-receipt.json",
+    "commitment": "/api/lean/commitment.json",
+    "certified": "/api/lean-certified.json"
+  }
+}

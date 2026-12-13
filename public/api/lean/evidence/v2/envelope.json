@@ -1,0 +1,7 @@
+{
+  "schema": "clawd.lean-certificate-envelope.v2",
+  "payloadSha256": "9c49d25a9f6cded139330863c59b8f004da0d0fabf853715b7b201be94de2d98",
+  "payload": "certificate.json",
+  "log": "guardian-log.txt",
+  "signature": null
+}

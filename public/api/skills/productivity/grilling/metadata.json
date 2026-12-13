@@ -1,7 +1,7 @@
 {
   "slug": "productivity/grilling",
-  "name": "grilling",
-  "description": "Grill the user relentlessly about a plan or design. Use when the user wants to stress-test a plan before building, or uses any 'grill' trigger phrases.",
+  "name": "productivity-grilling",
+  "description": "Productivity collection edition of the iterative design interview: resolve dependencies and stress-test a plan one decision at a time.",
   "category": "Utilities",
   "skill": "/api/skills/productivity/grilling/SKILL.md"
 }

@@ -1,0 +1,7 @@
+{
+  "slug": "solana/lean-paper-trading",
+  "name": "lean-paper-trading",
+  "description": "Evaluate paper-trading plans against formal safety obligations without live orders.",
+  "category": "Solana / Blockchain",
+  "skill": "/api/skills/solana/lean-paper-trading/SKILL.md"
+}

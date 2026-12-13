@@ -1,0 +1,14 @@
+{
+  "schema": "clawd.lean-witness-trust.v1",
+  "keys": [
+    {
+      "keyId": "eeb9c2672dafb09cb852106b5ca9381508fcdf24dc6612246428b1074893762e",
+      "status": "active",
+      "scope": "historical-policy-model-evidence-only",
+      "allowedCertificates": [
+        "0d23f39abd40ce7fb2862807f1e247eb631f09bc4a0014ee9e7700dc22b79153"
+      ],
+      "publicKeyPem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAZ94hLcd+9gz3xZ9BFum4cMXXUq9leqs7PwTu+Zag2p8=\n-----END PUBLIC KEY-----\n"
+    }
+  ]
+}

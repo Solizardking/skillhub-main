@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "skill-verification/v1",
+  "slug": "solana/lean-verified-coding",
+  "name": "lean-verified-coding",
+  "description": "Prepare sandbox code changes with specified proof obligations and artifact evidence.",
+  "source": "https://skills.x402.wtf/api/skills/solana/lean-verified-coding/SKILL.md",
+  "metadata": "https://skills.x402.wtf/api/skills/solana/lean-verified-coding/metadata.json",
+  "bundleHash": "sha256-e99f7edd5d0f508e671a8b9306664fbd1cda9f33a980d034990558754a02a6b1",
+  "merkleLeaf": "sha256-29f4a7b507440a75e27c53f82218355794889ffefaef299c31825c272a6c8b6b",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 878,
+      "sha256": "sha256-c62e9be4ca55a356e1989e5bf42e036737c37745db0ffa1d69488290b96748ee"
+    }
+  ],
+  "registry": "https://skills.x402.wtf/.well-known/onchain-skill-registry.json",
+  "solana": {
+    "cluster": "mainnet-beta",
+    "status": "anchor-ready",
+    "registryProgramId": null,
+    "registryPda": null
+  }
+}

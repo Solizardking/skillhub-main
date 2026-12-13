@@ -1,17 +1,17 @@
 {
   "schemaVersion": "skill-verification/v1",
   "slug": "personal/obsidian-vault",
-  "name": "obsidian-vault",
-  "description": "Search, create, and manage notes in the Obsidian vault with wikilinks and index notes. Use when user wants to find, create, or organize notes in Obsidian.",
+  "name": "personal-obsidian-vault",
+  "description": "Personal collection edition of the Obsidian note workflow, covering search, wikilinks, note creation, and index maintenance.",
   "source": "https://skills.x402.wtf/api/skills/personal/obsidian-vault/SKILL.md",
   "metadata": "https://skills.x402.wtf/api/skills/personal/obsidian-vault/metadata.json",
-  "bundleHash": "sha256-7e1619b7a3e755aa5bb5b270c74a31818b01125a51cd64104b220f6f502e7197",
-  "merkleLeaf": "sha256-9b8de4dc7cd8700fbc2193bb7fd7263a494760b0012ad97f256ff74a98a4dade",
+  "bundleHash": "sha256-e5184574ab47f2535c5843702e73e11ac376791df3c3ec159edb5fc5c9cbd77e",
+  "merkleLeaf": "sha256-8a02761780b0ecdbad2aeca75e4fff297f477f9d642830cfa26efe1afe393ccf",
   "files": [
     {
       "path": "SKILL.md",
-      "bytes": 1511,
-      "sha256": "sha256-7bed1d552aa5e9345e493cd62cb13e65c5d829d153c349afdb2cb91c809fa6c4"
+      "bytes": 1492,
+      "sha256": "sha256-202f0f1fe61f82c6c3c4f8a7495440e3fb6184c25ccad603863166c3233f5673"
     }
   ],
   "registry": "https://skills.x402.wtf/.well-known/onchain-skill-registry.json",

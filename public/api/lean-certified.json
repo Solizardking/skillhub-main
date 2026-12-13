@@ -1,0 +1,9 @@
+{
+  "schema": "clawd.lean-certified-catalog.v1",
+  "mode": "fail-closed",
+  "certificationEnabled": false,
+  "authorizesExecution": false,
+  "candidateCount": 692,
+  "certifiedCount": 0,
+  "items": []
+}

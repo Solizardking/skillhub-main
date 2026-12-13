@@ -1,17 +1,17 @@
 {
   "schemaVersion": "skill-verification/v1",
   "slug": "personal/edit-article",
-  "name": "edit-article",
-  "description": "Edit and improve articles by restructuring sections, improving clarity, and tightening prose. Use when user wants to edit, revise, or improve an article draft.",
+  "name": "personal-edit-article",
+  "description": "Personal collection edition of the article-editing playbook: restructure sections, clarify arguments, and revise prose for readability.",
   "source": "https://skills.x402.wtf/api/skills/personal/edit-article/SKILL.md",
   "metadata": "https://skills.x402.wtf/api/skills/personal/edit-article/metadata.json",
-  "bundleHash": "sha256-3d1df50a645d24df0eb3354b97c78d7b329505449449ef8897bab00e742946d5",
-  "merkleLeaf": "sha256-e9972b5967234b53f6b673539e55d8b673422a8c462967db9889339c28001506",
+  "bundleHash": "sha256-98c8b3d7dc401eeb3a464e5d32258d8420bb0295b5aec40ff68638ec46db20f9",
+  "merkleLeaf": "sha256-4cb251a97d34e2b7c2a0de73e89a168615b05e0fcc1f9fe0a3a6f64623412234",
   "files": [
     {
       "path": "SKILL.md",
-      "bytes": 752,
-      "sha256": "sha256-e10fba546f45357fe0aaa7494b9e186910d4525818d19f9b2ad6f28cc506aa5e"
+      "bytes": 739,
+      "sha256": "sha256-ed66ff8d0be154f6c1af76ada58d3aadbcc5e0764b82968d617782fce339f156"
     }
   ],
   "registry": "https://skills.x402.wtf/.well-known/onchain-skill-registry.json",

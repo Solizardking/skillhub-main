@@ -1,12 +1,12 @@
 {
   "schemaVersion": "skill-verification/v1",
   "slug": "engineering/prototype",
-  "name": "prototype",
-  "description": "Build a throwaway prototype to answer a design question. Use when the user wants to sanity-check whether a state model or logic feels right, or explore what a UI should look like.",
+  "name": "engineering-prototype",
+  "description": "Build an engineering throwaway prototype to test a state machine, logic model, or UI design question before implementing production code.",
   "source": "https://skills.x402.wtf/api/skills/engineering/prototype/SKILL.md",
   "metadata": "https://skills.x402.wtf/api/skills/engineering/prototype/metadata.json",
-  "bundleHash": "sha256-92cbd6135305580e87b499db615570efbccb3f931a8319853e80453a423d621a",
-  "merkleLeaf": "sha256-021a096fa7bb664f4b90882a9ef31c0779cb0cb01321645ed764e1ce5b39488e",
+  "bundleHash": "sha256-00a61c78293b22294beeaf1479593777e0714b1956759b9f0bd82d76b647bab7",
+  "merkleLeaf": "sha256-17e7d7f1bfef93a5883f3275c9ac6b2324c0f4dd0dd4f78041d95b663128cc91",
   "files": [
     {
       "path": "LOGIC.md",
@@ -15,8 +15,8 @@
     },
     {
       "path": "SKILL.md",
-      "bytes": 2799,
-      "sha256": "sha256-03074862d4b6e4eaf472aa75146e1d193dd9e3bba0e4303a9b2425562d1d44cc"
+      "bytes": 2771,
+      "sha256": "sha256-eb52df13299ba291fcbd9618725fdf54d694e5b25f151a72ebef8acb6e8d276e"
     },
     {
       "path": "UI.md",

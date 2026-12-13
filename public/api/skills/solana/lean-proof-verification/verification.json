@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "skill-verification/v1",
+  "slug": "solana/lean-proof-verification",
+  "name": "lean-proof-verification",
+  "description": "Independently check pinned Lean statements and proof artifacts; distinguish candidate proofs from checked properties.",
+  "source": "https://skills.x402.wtf/api/skills/solana/lean-proof-verification/SKILL.md",
+  "metadata": "https://skills.x402.wtf/api/skills/solana/lean-proof-verification/metadata.json",
+  "bundleHash": "sha256-a8e9e3cd9afaf69a9fd00ee1bceaf2b8886f656e393aad329bb450d5298d5cfc",
+  "merkleLeaf": "sha256-f0b6b8c0092b1e4b97c668e24734f8d6c11108393126bdc082f234cf60cd5396",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 934,
+      "sha256": "sha256-be0342ed7f15f7621a2c3d11ecafbb2656d557b611078d165a51af7f3cb1dc5f"
+    }
+  ],
+  "registry": "https://skills.x402.wtf/.well-known/onchain-skill-registry.json",
+  "solana": {
+    "cluster": "mainnet-beta",
+    "status": "anchor-ready",
+    "registryProgramId": null,
+    "registryPda": null
+  }
+}

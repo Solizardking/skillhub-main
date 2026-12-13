@@ -2,11 +2,11 @@
   "schemaVersion": "skill-verification/v1",
   "slug": "magicblock",
   "name": "magicblock",
-  "description": "MagicBlock Ephemeral Rollups development patterns for Solana. Covers delegation/undelegation flows, dual-connection architecture (base layer + ER), cranks for scheduled tasks, VRF for verifiable randomness, magic actions for atomic ER-commit + base-layer follow-ups, private payments API (deposits, transfers, withdrawals, swaps, and challenge/login auth flow), commit sponsorship and fee vault wiring, lamports top-up for delegated accounts, and TypeScript/Anchor integration. Use for high-performance gaming, real-time apps, private transfers and swaps, and fast transaction throughput on Solana.",
+  "description": "MagicBlock Ephemeral Rollups development patterns for Solana. Covers delegation/undelegation flows, dual-connection architecture (base layer + ER), cranks for scheduled tasks, VRF for verifiable randomness, magic actions for atomic ER-commit + base-layer follow-ups, private payments API (deposits, transfers, withdrawals, swaps, and challenge/login auth flow), commit sponsorship and fee vault wiring, lamports top-up for delegated accounts, Ephemeral SPL Token lifecycle, and TypeScript/Anchor integration. Use for high-performance gaming, real-time apps, private transfers and swaps, and fast transaction throughput on Solana.",
   "source": "https://skills.x402.wtf/api/skills/magicblock/SKILL.md",
   "metadata": "https://skills.x402.wtf/api/skills/magicblock/metadata.json",
-  "bundleHash": "sha256-4ae5e6ee97ea8f97e3e43f3459be6236207663572469fced6a19d035401e920d",
-  "merkleLeaf": "sha256-5d1a982dd997a18c91a61b72d662c95567c9b5fc4f4e4678498eb563c2c8ee25",
+  "bundleHash": "sha256-ae4a54cee37c5832f043cd193c0f4382f4b461dea41ce87580c3c5032c63b269",
+  "merkleLeaf": "sha256-bbc3748045a8939eebb41beea273002c7f8634318c2b9afcd236c901fd537c2b",
   "files": [
     {
       "path": "agents/openai.yaml",
@@ -45,8 +45,8 @@
     },
     {
       "path": "SKILL.md",
-      "bytes": 7605,
-      "sha256": "sha256-793e4f178db70d6c05a983cbc097483c3b02cd73ebab1d0d95c65c718c19789e"
+      "bytes": 9766,
+      "sha256": "sha256-4fbb5c40f7dbbc38fb810b89dcb28c276ea7b2193243661b45a2e74d5dd09c5e"
     },
     {
       "path": "typescript-setup.md",

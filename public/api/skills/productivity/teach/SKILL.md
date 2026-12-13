@@ -1,6 +1,6 @@
 ---
-name: productivity-teach
-description: Teach the user a new skill or concept in a multi-session teaching workspace with missions, lessons, and learning records.
+name: productivity-teach-alias
+description: "Productivity collection edition of the multi-session teaching workflow, using a mission, structured lessons, and learning records."
 disable-model-invocation: true
 argument-hint: "What would you like to learn about?"
 ---

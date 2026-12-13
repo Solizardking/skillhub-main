@@ -1,0 +1,7 @@
+{
+  "slug": "solana/lean-verified-coding",
+  "name": "lean-verified-coding",
+  "description": "Prepare sandbox code changes with specified proof obligations and artifact evidence.",
+  "category": "Solana / Blockchain",
+  "skill": "/api/skills/solana/lean-verified-coding/SKILL.md"
+}

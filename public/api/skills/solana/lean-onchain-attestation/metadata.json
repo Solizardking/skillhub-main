@@ -1,0 +1,7 @@
+{
+  "slug": "solana/lean-onchain-attestation",
+  "name": "lean-onchain-attestation",
+  "description": "Prepare and inspect unsigned Solana evidence commitments for skills and agent actions.",
+  "category": "Solana / Blockchain",
+  "skill": "/api/skills/solana/lean-onchain-attestation/SKILL.md"
+}

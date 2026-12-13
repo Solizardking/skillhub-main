@@ -2,16 +2,16 @@
   "schemaVersion": "skill-verification/v1",
   "slug": "engineering/ask-matt",
   "name": "ask-matt",
-  "description": "Ask which skill or flow fits your situation. A router over the skills in this repo.",
+  "description": "Choose the next software-engineering skill or workflow for a codebase, design decision, implementation, or refactoring task.",
   "source": "https://skills.x402.wtf/api/skills/engineering/ask-matt/SKILL.md",
   "metadata": "https://skills.x402.wtf/api/skills/engineering/ask-matt/metadata.json",
-  "bundleHash": "sha256-91e26eaf1a40f32057749c111a0afa4c7f558cd766986ac44390dc042c3f1b7b",
-  "merkleLeaf": "sha256-f5cd9010b7dd1f5a976449c3e6dbea1312f5b8ff4ea928a2f1ed0002d8b4ae9e",
+  "bundleHash": "sha256-1a76e36e3901913c0cc3d388b529f57f54f9e749cd2faac0df0b43f15aa39f6e",
+  "merkleLeaf": "sha256-a09f5f020e52c08d3df202019800b91be465a43bf86ec91c87755074c50e95e4",
   "files": [
     {
       "path": "SKILL.md",
-      "bytes": 7859,
-      "sha256": "sha256-4465bad6bb9f7426743c1013d88740594da34e0f9934d375d93bbf981d5317b5"
+      "bytes": 7938,
+      "sha256": "sha256-b44017b2978c35c4dec4f804c92650c36e5e7cba937618fdce8dd843c61d741b"
     }
   ],
   "registry": "https://skills.x402.wtf/.well-known/onchain-skill-registry.json",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": "skillhub-public-ledger/v1",
-  "generatedAt": "2026-08-13T21:22:02.897Z",
+  "generatedAt": "2026-12-13T00:06:40.465Z",
   "security": {
     "redacted": true,
     "policy": [
@@ -55,13 +55,13 @@
   },
   "agentregistry": {
     "mirrorUrl": "/api/agentregistry.json",
-    "generatedAt": "2026-08-13T21:22:02.321Z",
-    "selected": 674,
-    "totalSkills": 674,
-    "merkleRoot": "sha256-2c4114d939baec093447807cebbd5777ed2116ab912c94c326e53c2bd80a9793",
-    "catalogHash": "sha256-4f387aa29c6ba4a26135abe0e7d36b87eaa371c263d0b1a33a28821fc4aa5849",
-    "anchorStatus": "anchored",
-    "versionField": "1.0.0-onchain.4f387aa2.r6rCVKjx",
+    "generatedAt": "2026-12-13T00:06:40.410Z",
+    "selected": 692,
+    "totalSkills": 692,
+    "merkleRoot": "sha256-77f32942ceca0f2cd968eef592811acda4c1cad6d22540f1023c137a50d2cce4",
+    "catalogHash": "sha256-f99fc5ad6ff8014f6bbe31df9e9b0fbec0f2e4700f041e79a79979a126a3dbca",
+    "anchorStatus": "anchor-stale",
+    "versionField": "1.0.0-onchain.f99fc5ad.r6rCVKjx",
     "importCommand": "npm run publish:agentregistry:onchain"
   },
   "count": 2,

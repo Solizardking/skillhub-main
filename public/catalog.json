@@ -350,7 +350,7 @@
   {
     "slug": "magicblock",
     "name": "magicblock",
-    "description": "MagicBlock Ephemeral Rollups development patterns for Solana. Covers delegation/undelegation flows, dual-connection architecture (base layer + ER), cranks for scheduled tasks, VRF for verifiable randomness, magic actions for atomic ER-commit + base-layer follow-ups, private payments API (deposits, transfers, withdrawals, swaps, and challenge/login auth flow), commit sponsorship and fee vault wiring, lamports top-up for delegated accounts, and TypeScript/Anchor integration. Use for high-performance gaming, real-time apps, private transfers and swaps, and fast transaction throughput on Solana.",
+    "description": "MagicBlock Ephemeral Rollups development patterns for Solana. Covers delegation/undelegation flows, dual-connection architecture (base layer + ER), cranks for scheduled tasks, VRF for verifiable randomness, magic actions for atomic ER-commit + base-layer follow-ups, private payments API (deposits, transfers, withdrawals, swaps, and challenge/login auth flow), commit sponsorship and fee vault wiring, lamports top-up for delegated accounts, Ephemeral SPL Token lifecycle, and TypeScript/Anchor integration. Use for high-performance gaming, real-time apps, private transfers and swaps, and fast transaction throughput on Solana.",
     "category": "Solana / Blockchain"
   },
   {
@@ -864,6 +864,30 @@
     "category": "Solana / Blockchain"
   },
   {
+    "slug": "solana/lean-onchain-attestation",
+    "name": "lean-onchain-attestation",
+    "description": "Prepare and inspect unsigned Solana evidence commitments for skills and agent actions.",
+    "category": "Solana / Blockchain"
+  },
+  {
+    "slug": "solana/lean-paper-trading",
+    "name": "lean-paper-trading",
+    "description": "Evaluate paper-trading plans against formal safety obligations without live orders.",
+    "category": "Solana / Blockchain"
+  },
+  {
+    "slug": "solana/lean-proof-verification",
+    "name": "lean-proof-verification",
+    "description": "Independently check pinned Lean statements and proof artifacts; distinguish candidate proofs from checked properties.",
+    "category": "Solana / Blockchain"
+  },
+  {
+    "slug": "solana/lean-verified-coding",
+    "name": "lean-verified-coding",
+    "description": "Prepare sandbox code changes with specified proof obligations and artifact evidence.",
+    "category": "Solana / Blockchain"
+  },
+  {
     "slug": "sponge-wallet",
     "name": "sponge-wallet",
     "description": "Crypto wallet, token swaps, cross-chain bridges, and access to paid external services (search, image gen, web scraping, AI, and more) via x402 payments.",
@@ -1232,7 +1256,7 @@
   {
     "slug": "engineering/ask-matt",
     "name": "ask-matt",
-    "description": "Ask which skill or flow fits your situation. A router over the skills in this repo.",
+    "description": "Choose the next software-engineering skill or workflow for a codebase, design decision, implementation, or refactoring task.",
     "category": "Dev Tools / Agents"
   },
   {
@@ -1417,14 +1441,14 @@
   },
   {
     "slug": "productivity/handoff",
-    "name": "productivity-handoff",
-    "description": "Compact the current conversation into a handoff document for another agent to pick up.",
+    "name": "productivity-handoff-alias",
+    "description": "Productivity collection edition of the agent handoff playbook: summarize the current session and point to artifacts for the next agent.",
     "category": "Dev Tools / Agents"
   },
   {
     "slug": "productivity/writing-great-skills",
-    "name": "writing-great-skills",
-    "description": "Reference for writing and editing skills well — the vocabulary and principles that make a skill predictable.",
+    "name": "productivity-writing-great-skills",
+    "description": "Productivity collection edition of the skill-authoring reference, covering predictable agent procedures, invocation, and skill vocabulary.",
     "category": "Dev Tools / Agents"
   },
   {
@@ -3697,14 +3721,14 @@
   },
   {
     "slug": "personal/obsidian-vault",
-    "name": "obsidian-vault",
-    "description": "Search, create, and manage notes in the Obsidian vault with wikilinks and index notes. Use when user wants to find, create, or organize notes in Obsidian.",
+    "name": "personal-obsidian-vault",
+    "description": "Personal collection edition of the Obsidian note workflow, covering search, wikilinks, note creation, and index maintenance.",
     "category": "Productivity / Messaging"
   },
   {
     "slug": "productivity/teach",
-    "name": "productivity-teach",
-    "description": "Teach the user a new skill or concept in a multi-session teaching workspace with missions, lessons, and learning records.",
+    "name": "productivity-teach-alias",
+    "description": "Productivity collection edition of the multi-session teaching workflow, using a mission, structured lessons, and learning records.",
     "category": "Productivity / Messaging"
   },
   {
@@ -3841,8 +3865,8 @@
   },
   {
     "slug": "engineering/prototype",
-    "name": "prototype",
-    "description": "Build a throwaway prototype to answer a design question. Use when the user wants to sanity-check whether a state model or logic feels right, or explore what a UI should look like.",
+    "name": "engineering-prototype",
+    "description": "Build an engineering throwaway prototype to test a state machine, logic model, or UI design question before implementing production code.",
     "category": "Utilities"
   },
   {
@@ -4063,20 +4087,20 @@
   },
   {
     "slug": "personal/edit-article",
-    "name": "edit-article",
-    "description": "Edit and improve articles by restructuring sections, improving clarity, and tightening prose. Use when user wants to edit, revise, or improve an article draft.",
+    "name": "personal-edit-article",
+    "description": "Personal collection edition of the article-editing playbook: restructure sections, clarify arguments, and revise prose for readability.",
     "category": "Utilities"
   },
   {
     "slug": "productivity/grill-me",
-    "name": "grill-me",
-    "description": "A relentless interview to sharpen a plan or design.",
+    "name": "productivity-grill-me",
+    "description": "Manual productivity collection edition of the structured plan interview, invoking the grilling workflow to sharpen a design.",
     "category": "Utilities"
   },
   {
     "slug": "productivity/grilling",
-    "name": "grilling",
-    "description": "Grill the user relentlessly about a plan or design. Use when the user wants to stress-test a plan before building, or uses any 'grill' trigger phrases.",
+    "name": "productivity-grilling",
+    "description": "Productivity collection edition of the iterative design interview: resolve dependencies and stress-test a plan one decision at a time.",
     "category": "Utilities"
   },
   {

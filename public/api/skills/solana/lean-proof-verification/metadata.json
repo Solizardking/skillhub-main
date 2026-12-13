@@ -1,0 +1,7 @@
+{
+  "slug": "solana/lean-proof-verification",
+  "name": "lean-proof-verification",
+  "description": "Independently check pinned Lean statements and proof artifacts; distinguish candidate proofs from checked properties.",
+  "category": "Solana / Blockchain",
+  "skill": "/api/skills/solana/lean-proof-verification/SKILL.md"
+}

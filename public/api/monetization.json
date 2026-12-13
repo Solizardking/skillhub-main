@@ -1893,6 +1893,58 @@
       "offchainEnabled": false
     },
     {
+      "slug": "solana/lean-onchain-attestation",
+      "name": "lean-onchain-attestation",
+      "category": "Solana / Blockchain",
+      "mode": "tip",
+      "merchant": {
+        "name": "Skill Hub",
+        "wallet": ""
+      },
+      "network": "mainnet",
+      "onchainEnabled": false,
+      "offchainEnabled": false
+    },
+    {
+      "slug": "solana/lean-paper-trading",
+      "name": "lean-paper-trading",
+      "category": "Solana / Blockchain",
+      "mode": "tip",
+      "merchant": {
+        "name": "Skill Hub",
+        "wallet": ""
+      },
+      "network": "mainnet",
+      "onchainEnabled": false,
+      "offchainEnabled": false
+    },
+    {
+      "slug": "solana/lean-proof-verification",
+      "name": "lean-proof-verification",
+      "category": "Solana / Blockchain",
+      "mode": "tip",
+      "merchant": {
+        "name": "Skill Hub",
+        "wallet": ""
+      },
+      "network": "mainnet",
+      "onchainEnabled": false,
+      "offchainEnabled": false
+    },
+    {
+      "slug": "solana/lean-verified-coding",
+      "name": "lean-verified-coding",
+      "category": "Solana / Blockchain",
+      "mode": "tip",
+      "merchant": {
+        "name": "Skill Hub",
+        "wallet": ""
+      },
+      "network": "mainnet",
+      "onchainEnabled": false,
+      "offchainEnabled": false
+    },
+    {
       "slug": "sponge-wallet",
       "name": "sponge-wallet",
       "category": "Solana / Blockchain",
@@ -3090,7 +3142,7 @@
     },
     {
       "slug": "productivity/handoff",
-      "name": "productivity-handoff",
+      "name": "productivity-handoff-alias",
       "category": "Dev Tools / Agents",
       "mode": "tip",
       "merchant": {
@@ -3103,7 +3155,7 @@
     },
     {
       "slug": "productivity/writing-great-skills",
-      "name": "writing-great-skills",
+      "name": "productivity-writing-great-skills",
       "category": "Dev Tools / Agents",
       "mode": "tip",
       "merchant": {
@@ -8030,7 +8082,7 @@
     },
     {
       "slug": "personal/obsidian-vault",
-      "name": "obsidian-vault",
+      "name": "personal-obsidian-vault",
       "category": "Productivity / Messaging",
       "mode": "tip",
       "merchant": {
@@ -8043,7 +8095,7 @@
     },
     {
       "slug": "productivity/teach",
-      "name": "productivity-teach",
+      "name": "productivity-teach-alias",
       "category": "Productivity / Messaging",
       "mode": "tip",
       "merchant": {
@@ -8342,7 +8394,7 @@
     },
     {
       "slug": "engineering/prototype",
-      "name": "prototype",
+      "name": "engineering-prototype",
       "category": "Utilities",
       "mode": "tip",
       "merchant": {
@@ -8823,7 +8875,7 @@
     },
     {
       "slug": "personal/edit-article",
-      "name": "edit-article",
+      "name": "personal-edit-article",
       "category": "Utilities",
       "mode": "tip",
       "merchant": {
@@ -8836,7 +8888,7 @@
     },
     {
       "slug": "productivity/grill-me",
-      "name": "grill-me",
+      "name": "productivity-grill-me",
       "category": "Utilities",
       "mode": "tip",
       "merchant": {
@@ -8849,7 +8901,7 @@
     },
     {
       "slug": "productivity/grilling",
-      "name": "grilling",
+      "name": "productivity-grilling",
       "category": "Utilities",
       "mode": "tip",
       "merchant": {
