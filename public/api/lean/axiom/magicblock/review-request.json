@@ -1,0 +1,24 @@
+{
+  "schema": "clawd.axiom.skill-review-request.v1",
+  "slug": "magicblock",
+  "bundleHash": "sha256-ae4a54cee37c5832f043cd193c0f4382f4b461dea41ce87580c3c5032c63b269",
+  "merkleLeaf": "sha256-bbc3748045a8939eebb41beea273002c7f8634318c2b9afcd236c901fd537c2b",
+  "merkleRoot": "sha256-77f32942ceca0f2cd968eef592811acda4c1cad6d22540f1023c137a50d2cce4",
+  "catalogHash": "sha256-f99fc5ad6ff8014f6bbe31df9e9b0fbec0f2e4700f041e79a79979a126a3dbca",
+  "scope": "current-skill-bundle-review",
+  "requiredEvidence": [
+    "fresh-security-scan-and-reviewed-findings",
+    "independent-kernel-checked-policy-proof",
+    "current-bundle-correspondence",
+    "trusted-signed-review-receipt",
+    "finalized-solana-receipt-readback"
+  ],
+  "requestSha256": "sha256-54c49fee8ab163d8859e88aac8f61e8d458120f5a06286a351708015c604c83f",
+  "status": "review-request-only",
+  "reviewerAuthenticated": false,
+  "proofVerified": false,
+  "finalized": false,
+  "transactionSignature": null,
+  "certifiesSkill": false,
+  "authorizesExecution": false
+}

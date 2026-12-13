@@ -1,16 +1,16 @@
 # Skill Scanner Results
 
-Scanned at: 2026-07-20T17:32:55.458Z
+Scanned at: 2026-12-13T00:11:25.332Z
 
-- Skills scanned: 594
-- Local skills available: 594
-- On-chain skills: 422
-- Off-chain skills: 172
-- Verified skills: 594
+- Skills scanned: 692
+- Local skills available: 692
+- On-chain skills: 488
+- Off-chain skills: 204
+- Verified skills: 692
 - Changed skills: 0
 - Missing verification: 0
-- Critical findings: 18
-- High findings: 1861
+- Critical findings: 19
+- High findings: 1944
 - Install telemetry source: not tracked locally
 
 ## On-Chain Registry
@@ -18,8 +18,8 @@ Scanned at: 2026-07-20T17:32:55.458Z
 - Status: anchor-ready
 - Anchor state: planned
 - Registry root valid: yes
-- Merkle root: sha256-c60e06beec03f9792cf635caaf3244b05b034b0d277d22129bba29baf97ebb39
-- Catalog hash: sha256-6b1894b3bfe274be2d859a27fa60f5cbc2cc24cbabb5b09d65716b537c8c702e
+- Merkle root: sha256-77f32942ceca0f2cd968eef592811acda4c1cad6d22540f1023c137a50d2cce4
+- Catalog hash: sha256-f99fc5ad6ff8014f6bbe31df9e9b0fbec0f2e4700f041e79a79979a126a3dbca
 
 ## Skills Requiring Review
 
@@ -39,12 +39,14 @@ Scanned at: 2026-07-20T17:32:55.458Z
 - helius-skills/helius-jupiter: high risk, 112 findings, verification verified
 - helius-skills/helius-phantom: high risk, 115 findings, verification verified
 - metaplex/skills/metaplex: high risk, 57 findings, verification verified
+- moonpay-wallet-statusline: high risk, 25 findings, verification verified
 - pay-with-any-token: high risk, 24 findings, verification verified
 - solana-clawd-agents: high risk, 692 findings, verification verified
 - solana-common-errors: high risk, 17 findings, verification verified
 - solana-dev: high risk, 180 findings, verification verified
 - sponge-wallet: high risk, 12 findings, verification verified
 - swap-planner: high risk, 16 findings, verification verified
+- huashu-data-pro: high risk, 9 findings, verification verified
 - nvidia/amc-setup-calibration-stack: high risk, 14 findings, verification verified
 - nvidia/deepstream-dev: critical risk, 85 findings, verification verified
 - nvidia/deepstream-import-vision-model: high risk, 10 findings, verification verified
@@ -61,5 +63,3 @@ Scanned at: 2026-07-20T17:32:55.458Z
 - nvidia/nemotron-speech: high risk, 26 findings, verification verified
 - nvidia/omniverse-realtime-viewer: high risk, 54 findings, verification verified
 - nvidia/omniverse-usd-performance-tuning: high risk, 8 findings, verification verified
-- nvidia/physical-ai-defect-image-generation: high risk, 10 findings, verification verified
-- nvidia/physical-ai-video-data-augmentation: high risk, 8 findings, verification verified
