@@ -1,6 +1,6 @@
 ---
-name: edit-article
-description: Edit and improve articles by restructuring sections, improving clarity, and tightening prose. Use when user wants to edit, revise, or improve an article draft.
+name: personal-edit-article
+description: "Personal collection edition of the article-editing playbook: restructure sections, clarify arguments, and revise prose for readability."
 disable-model-invocation: true
 ---
 
