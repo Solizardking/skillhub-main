@@ -69,7 +69,7 @@
     "test": "npm run test:lean-evidence && node scripts/build-catalog.mjs --check && node scripts/smoke-test-skills.mjs && node bin/skills.mjs list --json >/dev/null && node scripts/test-premiere-skills.mjs && node scripts/test-npm-pack.mjs && node scripts/test-skills-process.mjs && node scripts/test-skill-relay-onchain.mjs",
     "test:skills-process": "node scripts/test-skills-process.mjs",
     "test:relay-onchain": "node scripts/test-skill-relay-onchain.mjs",
-    "test:lean-evidence": "node --test scripts/lean-witness-v3.test.mjs scripts/lean-attestation.test.mjs scripts/publish-lean-evidence.test.mjs"
+    "test:lean-evidence": "node --test scripts/lean-witness-v3.test.mjs scripts/lean-attestation.test.mjs scripts/publish-lean-evidence.test.mjs scripts/lean-skill-proof.test.mjs"
   },
   "engines": {
     "node": ">=18"
