@@ -91,7 +91,7 @@ window.SKILL_SCAN_RESULTS = {
       }
     ]
   },
-  "scannedAt": "2026-12-13T00:11:25.332Z",
+  "scannedAt": "2026-12-15T20:48:20.986Z",
   "source": {
     "catalog": "local SKILL.md crawl",
     "canonicalSkills": 692,

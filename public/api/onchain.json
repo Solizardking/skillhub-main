@@ -1,6 +1,6 @@
 {
   "schemaVersion": "skillhub-onchain-summary/v1",
-  "generatedAt": "2026-12-13T00:11:27.736Z",
+  "generatedAt": "2026-12-15T20:48:23.670Z",
   "hubs": {
     "primary": "https://skills.x402.wtf",
     "aliases": [
@@ -46,7 +46,7 @@
   },
   "agentregistry": {
     "mirrorUrl": "/api/agentregistry.json",
-    "generatedAt": "2026-12-13T00:11:27.691Z",
+    "generatedAt": "2026-12-15T20:48:23.622Z",
     "selected": 692,
     "totalSkills": 692,
     "merkleRoot": "sha256-77f32942ceca0f2cd968eef592811acda4c1cad6d22540f1023c137a50d2cce4",
