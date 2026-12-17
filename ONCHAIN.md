@@ -37,7 +37,7 @@ npm run relay:upload           # browser UI + API: upload → scanner → wallet
 
 User-submitted skills land in `onchain/submissions/<jobId>/` (private, gitignored) with optional
 Irys package and `skillhub:skill:v1|…` memo. A **redacted** ledger is exported to
-`onchain/public-ledger.json` and `public/api/submissions.json` for GitHub + https://skills.x402.wtf/submissions.
+`onchain/public-ledger.json` and `public/api/submissions.json` for GitHub + https://skills.lean.trading/submissions.
 
 Full docs: [UPLOAD.md](./UPLOAD.md) · [onchain/README.md](./onchain/README.md) · [DOMAINS.md](./DOMAINS.md).
 

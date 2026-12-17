@@ -43,9 +43,9 @@ npm run relay:upload
 
 Open **http://127.0.0.1:8787/** or production:
 
-- **https://skills.clawdcode.net/publish** (UI) → API **https://skillhub-upload-relay.fly.dev**
-- Fallback API: https://skillhub-upload-relay.onrender.com
-- Override: `?api=https://skillhub-upload-relay.fly.dev`
+- **https://skills.lean.trading/publish** (UI) → API **https://skillhub-upload-relay-8bit.fly.dev**
+- Fallback API: https://skillhub-upload-relay-pkpv.onrender.com
+- Override: `?api=https://skillhub-upload-relay-8bit.fly.dev`
 
 ```bash
 # Deploy upload relay to Fly
@@ -138,8 +138,8 @@ Never includes private keys. See [onchain/README.md](./onchain/README.md).
 ## Related
 
 - Scanner hub: `/scanner`
-- Catalog: https://skills.x402.wtf
-- Submissions UI: https://skills.x402.wtf/submissions
-- Cheshire: https://cheshireterminal.ai/skills
+- Catalog: https://skills.lean.trading
+- Submissions UI: https://skills.lean.trading/submissions
+- Clawd: https://skills.lean.trading
 - Protocol: [ONCHAIN.md](./ONCHAIN.md)
 - Domains: [DOMAINS.md](./DOMAINS.md)

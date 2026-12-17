@@ -19,7 +19,7 @@ primary_region = "iad"
   SKILLHUB_MERCHANT_NAME = "Skill Hub"
   SKILLHUB_CORS_ORIGIN = "*"
   SKILLHUB_AUTO_INGEST = "0"
-  SKILLHUB_SITE_URL = "https://skills.clawdcode.net"
+  SKILLHUB_SITE_URL = "https://skills.lean.trading"
 
 [http_service]
   internal_port = 8080
