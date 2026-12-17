@@ -37,7 +37,7 @@ npm run relay:upload           # browser UI + API: upload → scanner → wallet
 
 User-submitted skills land in `onchain/submissions/<jobId>/` (private, gitignored) with optional
 Irys package and `skillhub:skill:v1|…` memo. A **redacted** ledger is exported to
-`onchain/public-ledger.json` and `public/api/submissions.json` for GitHub + https://skills.x402.wtf/submissions.
+`onchain/public-ledger.json` and `public/api/submissions.json` for GitHub + https://skills.lean.trading/submissions.
 
 Full docs: [UPLOAD.md](./UPLOAD.md) · [onchain/README.md](./onchain/README.md) · [DOMAINS.md](./DOMAINS.md).
 
@@ -88,3 +88,35 @@ Anyone can verify any skill against the anchor, with no trust in GitHub or the s
 | `--rpc <url>` | Custom RPC endpoint |
 | `--keypair <path>` | Keypair JSON to pay and sign with |
 | `--skip-arweave` | Re-anchor using the Arweave tx IDs from the last receipt |
+
+
+## Metaplex Core attestations (alongside the memo anchor)
+
+The catalog memo + Arweave pin remains the source of truth for *which bytes* were published (`bundleHash`, `merkleLeaf`, `merkleRoot`, `catalogHash`).
+
+OnchainAI / the Musebook-shaped artifact registry can also mint a **Metaplex Core asset** per skill (and for tools / MCP servers) on **Solana devnet**, using this same encoding:
+
+```
+bundleHash  = SHA-256("skill-bundle-v1" || 0x00 || path || 0x00 || content || 0x00 …)
+merkleLeaf  = SHA-256(slug || 0x00 || bundleHash)   // bundleHash includes the "sha256-" prefix
+contentHash = bundleHash                             // 32-byte digest stored on the registry record
+```
+
+That is exactly what `scripts/build-catalog.mjs` already computes. Do not invent a second hash scheme.
+
+The Core asset is an *identity/registry record* in the same spirit as [registry.musebook.trade](https://registry.musebook.trade) agent identities: type `skill` | `tool` | `mcp_server` | `model` | `agent`, uniqueness key `(type, contentHash, version)`. Version for catalog skills is `1.0.0-onchain.<catalogHash8>`, matching the agentregistry mirror.
+
+A sidecar file [`onchain/metaplex-attestations.json`](./onchain/metaplex-attestations.json) lists any minted devnet assets. It does **not** replace `onchain-skill-registry.json`.
+
+zk-clawd-primitives attestation is hooked as `pending`: the `clawd-zk` program is not deployed and verifying-key slots are empty, so every ZK proof is refused. Records are attested by the registering authority until circuits exist.
+
+Devnet only for those Core mints. Do not write mainnet assets or production `registry.musebook.trade` rows from this hook until reviewed and deployed on purpose.
+
+
+## LEAN verified skills (research track)
+
+The four source skills under skills/solana/lean-* define independent proof checking, sandbox coding, paper trading and unsigned attestation workflows. They are candidates, not verified skills. Rebuild the generated catalog and run checks before merging.
+
+Reuse the existing bundleHash and Merkle root. For each formal claim, separately bind bundleHash, version, statement digest, proof digest, checker/toolchain digest and approved assumptions digest to an authenticated verifier record. The existing catalog anchor proves content integrity only. A future finalized on-chain record must bind that evidence to the same bundle and version; do not infer proof correctness from an unsigned manifest, a memo, a Core asset or a receipt commitment. The [LEAN receipt registry](https://github.com/Solizardking/solana-clawd/pull/71) is not deployed and does not verify proofs.
+
+No automated payments, publication or signing are authorized by these skills.
