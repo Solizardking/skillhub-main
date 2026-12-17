@@ -1,6 +1,6 @@
 {
   "schemaVersion": "skillhub-relay-state/v1",
-  "updatedAt": "2026-12-15T20:48:23.692Z",
+  "updatedAt": "2026-12-17T19:43:59.127Z",
   "reason": "one-shot",
   "totalSkills": 692,
   "nvidiaSkills": 229,
@@ -12,5 +12,5 @@
     "anchorStatus": "anchor-stale",
     "ledgerCount": 2
   },
-  "durationMs": 6709
+  "durationMs": 10551
 }
