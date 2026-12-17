@@ -140,6 +140,6 @@ Never includes private keys. See [onchain/README.md](./onchain/README.md).
 - Scanner hub: `/scanner`
 - Catalog: https://skills.lean.trading
 - Submissions UI: https://skills.lean.trading/submissions
-- Cheshire: https://skills.lean.trading
+- Clawd: https://skills.lean.trading
 - Protocol: [ONCHAIN.md](./ONCHAIN.md)
 - Domains: [DOMAINS.md](./DOMAINS.md)
