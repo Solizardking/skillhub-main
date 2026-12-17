@@ -688,6 +688,14 @@ Use this skill when the user wants a minimal example of a published agent skill.
           if (!now && prev) { emit("accountChanged", null); emit("disconnect"); }
         },
       };
+      // Only advertise signAndSendTransaction when the wallet actually
+      // has the feature. sendFeeTransaction branches on typeof, and an
+      // always-present stub that throws would shadow the working
+      // signTransaction + sendRawTransaction fallback for wallets that
+      // only implement solana:signTransaction.
+      if (!wallet.features["solana:signAndSendTransaction"]) {
+        adapter.signAndSendTransaction = undefined;
+      }
       try {
         wallet.features["standard:events"]?.on("change", (props) => {
           if (props.accounts) adapter._adoptAccounts(props.accounts);
@@ -714,6 +722,20 @@ Use this skill when the user wants a minimal example of a published agent skill.
         } else if (provider.isConnected && provider.publicKey) {
           state.wallet = pubkeyToString(provider.publicKey);
           paintWallet();
+        } else if (provider.isPhantom || provider.isBackpack) {
+          // Some legacy providers (Backpack especially) don't reliably
+          // expose isConnected/publicKey before connect. Attempt ONE
+          // silent trusted-only reconnect; a rejection just means this
+          // site isn't authorized yet, so swallow it without any UI
+          // error — the user can still connect explicitly.
+          try {
+            const resp = await provider.connect({ onlyIfTrusted: true });
+            const pk = resp?.publicKey || provider.publicKey;
+            if (pk) {
+              state.wallet = pubkeyToString(pk);
+              paintWallet();
+            }
+          } catch { /* not authorized yet */ }
         }
       });
     }
@@ -864,7 +886,7 @@ Use this skill when the user wants a minimal example of a published agent skill.
           if (!provider) {
             setBanner(
               "err",
-              "No Solana wallet found. Install Phantom, Backpack, or Solflare, then refresh this page.",
+              "No Solana wallet detected in this browser. On mobile, open this page inside the Phantom, Backpack, or Solflare app's in-app browser.",
             );
             return;
           }
@@ -891,9 +913,7 @@ Use this skill when the user wants a minimal example of a published agent skill.
 
           const pk = resp?.publicKey || provider.publicKey;
           if (!pk) {
-            throw new Error(
-              "Wallet opened but returned no public key. Unlock the extension and approve the connection.",
-            );
+            throw new Error("Wallet returned no public key.");
           }
           state.wallet = pubkeyToString(pk);
           paintWallet();
@@ -914,27 +934,15 @@ Use this skill when the user wants a minimal example of a published agent skill.
     }
 
     function formatWalletError(err, provider) {
+      // Surface exactly what the wallet said — its own message, its
+      // name, and its error code — and nothing else. Never append
+      // advice: canned guidance hides the real rejection reason and
+      // sends users chasing non-causes (other installed wallets are
+      // never the problem and never need to be disabled).
       const code = err?.code;
       const msg = String(err?.message || err || "Unknown wallet error");
       const who = provider?.name ? ` (${provider.name})` : "";
-      const suffix = code ? ` [code ${code}]` : "";
-      if (code === 4001 || /user rejected|denied|cancelled|canceled/i.test(msg)) {
-        return "Connection rejected in the wallet. Click Connect wallet and approve the request.";
-      }
-      if (/not been authorized|not authorized|forbidden/i.test(msg)) {
-        return "This site is not authorized in the wallet. Approve the connection prompt, or re-add the site under Trusted Apps.";
-      }
-      if (/Unexpected error/i.test(msg) || code === -32603) {
-        // The wallet's own internal error — most often a locked wallet
-        // or a connection prompt already open in the extension. Surface
-        // what the wallet actually said instead of guessing at causes;
-        // other installed wallets are not the problem and never need to
-        // be disabled.
-        return (
-          `Wallet connect failed${who}: ${msg}${suffix}. ` +
-          "Unlock the wallet and close any connection prompt already open in the extension, then try again."
-        );
-      }
+      const suffix = code !== undefined && code !== null ? ` [code ${code}]` : "";
       return `Wallet connect failed${who}: ${msg}${suffix}`;
     }
 
